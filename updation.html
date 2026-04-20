@@ -1,8 +1,51 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Simple Page</title>
+    <meta charset="UTF-8">
+    <title>Glitter Hi</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: black;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            font-size: 100px;
+            background: linear-gradient(
+                90deg,
+                red,
+                orange,
+                yellow,
+                green,
+                cyan,
+                blue,
+                violet,
+                red
+            );
+            background-size: 400%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: glitter 3s linear infinite, glow 1.5s ease-in-out infinite alternate;
+        }
+
+        @keyframes glitter {
+            0% { background-position: 0%; }
+            100% { background-position: 400%; }
+        }
+
+        @keyframes glow {
+            0% { text-shadow: 0 0 10px white, 0 0 20px cyan; }
+            100% { text-shadow: 0 0 20px yellow, 0 0 40px pink; }
+        }
+    </style>
 </head>
+
 <body>
     <h1>Hi</h1>
 </body>
